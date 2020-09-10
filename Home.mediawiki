@@ -10,7 +10,7 @@ Programming Details:
 Our program  
 • have two command line arguments for the parameters.The first argument is the name of the file we read the A matrix from, and the second argument is the name of the file we read the b vector from. Each line in a file represents a row,
 Example:  The file “A.txt” contains:
-3.14 1.59 2.65 3.58
+3.14 1.59 2.65 3.58 
 9.79 3.23 8.46 2.64
 3.38 3.27 9.50 2.88
 4.19 7.16 9.39 9.37
